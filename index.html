@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="రైతే రాజు – Farmer is the King. ML-powered crop recommendation, market price intelligence and agricultural advisory for all 36 states and UTs of India.">
+  <meta name="keywords" content="Indian farming, crop recommendation, agriculture India, random forest ML, kisan, raithe raju, APMC, eNAM">
+  <meta name="author" content="Naga Mahendra M">
+  <title>రైతే రాజు – Farmer is the King | ML Agricultural Advisory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tiro+Telugu&family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!-- ══ HEADER ══════════════════════════════════════════════════════════════ -->
+<header>
+  <div class="hglow"></div>
+  <div class="hi">
+    <div class="logo">🌾</div>
+    <div class="ht">
+      <h1>రైతే రాజు</h1>
+      <div class="tagline">🌿 Farmer is the King</div>
+      <div class="sub">
+        India's ML-Powered Agricultural Advisory &amp; Market Intelligence Portal
+        <span class="ml-badge">🤖 Random Forest AI</span>
+      </div>
+    </div>
+    <nav class="npills">
+      <a href="#advisor"   class="npill act">🌾 Crop Advisor</a>
+      <a href="#reference" class="npill out">📋 State Guide</a>
+    </nav>
+  </div>
+  <div class="hbar">
+    <div class="hs"><span class="hs-ico">🤖</span><div><div class="hs-lbl">ML Models</div><div class="hs-val">3 Random Forests</div></div></div>
+    <div class="hs"><span class="hs-ico">🌱</span><div><div class="hs-lbl">Crop Classes</div><div class="hs-val">30 Crops Trained</div></div></div>
+    <div class="hs"><span class="hs-ico">🎯</span><div><div class="hs-lbl">Accuracy</div><div class="hs-val">85% Crop · 95% Suit</div></div></div>
+    <div class="hs"><span class="hs-ico">🌍</span><div><div class="hs-lbl">Coverage</div><div class="hs-val">36 States &amp; UTs</div></div></div>
+  </div>
+</header>
+
+<!-- ══ MAIN ════════════════════════════════════════════════════════════════ -->
+<main>
+
+  <!-- Crop & Market Analyser -->
+  <section class="panel" id="advisor">
+    <div class="ptitle"><span>🧑‍🌾</span> ML Crop &amp; Market Analyser</div>
+    <div class="pdesc">The Random Forest model analyses your soil nutrients, temperature, humidity and rainfall to recommend the best crops — real machine learning, no guesswork.</div>
+
+    <div class="fgrid">
+
+      <!-- Column 1: Temperature + Moisture -->
+      <div class="fg">
+        <div class="flbl">🌡️ Current Temperature</div>
+        <div class="tt">
+          <div><span class="tv" id="tv">28</span><span class="tu">°C</span></div>
+          <span class="tl2" id="tl">☀️ Warm</span>
+        </div>
+        <div class="strk">
+          <input type="range" id="ts" min="0" max="50" value="28" step="1" aria-label="Temperature slider">
+        </div>
+        <div class="tticks">
+          <span>0°<br>❄️</span><span>10°</span><span>20°<br>🌤</span>
+          <span>30°</span><span>40°<br>☀️</span><span>50°<br>🔥</span>
+        </div>
+
+        <div class="flbl fgap">💧 Soil Moisture Level</div>
+        <select id="moist" aria-label="Soil moisture">
+          <option value="very_low">Very Low (&lt;20%) – Drought</option>
+          <option value="low">Low (20–40%) – Needs Irrigation</option>
+          <option value="medium" selected>Medium (40–60%) – Adequate</option>
+          <option value="high">High (60–80%) – Well Moist</option>
+          <option value="very_high">Very High (&gt;80%) – Waterlogged Risk</option>
+        </select>
+      </div>
+
+      <!-- Column 2: Soil + Crop + Season -->
+      <div class="fg">
+        <div class="flbl">🪨 Soil Type</div>
+        <select id="soil" aria-label="Soil type">
+          <option value="">— Select Soil Type —</option>
+          <option value="alluvial">Alluvial Soil (Indo-Gangetic)</option>
+          <option value="black">Black / Regur Soil (Cotton Soil)</option>
+          <option value="red">Red &amp; Yellow Soil</option>
+          <option value="laterite">Laterite Soil</option>
+          <option value="arid">Arid / Desert Soil</option>
+          <option value="saline">Saline / Alkaline Soil</option>
+          <option value="forest">Forest / Mountain Soil</option>
+          <option value="peaty">Peaty / Marshy Soil</option>
+          <option value="sandy">Sandy / Coastal Soil</option>
+        </select>
+
+        <div class="flbl fgap">🌱 Crop You Want to Grow</div>
+        <input type="text" class="txti" id="cropInp" placeholder="e.g. Wheat, Rice, Cotton…" aria-label="Crop name">
+
+        <div class="flbl fgap">📅 Growing Season</div>
+        <select id="season" aria-label="Growing season">
+          <option value="kharif">Kharif (June–Nov · Monsoon)</option>
+          <option value="rabi">Rabi (Oct–Mar · Winter)</option>
+          <option value="zaid">Zaid (Mar–Jun · Summer)</option>
+        </select>
+      </div>
+
+      <!-- Column 3: State + Market + Farm -->
+      <div class="fg">
+        <div class="flbl">📍 State / Union Territory</div>
+        <select id="stsel" aria-label="State or Union Territory">
+          <option value="">— Select State / UT —</option>
+          <optgroup label="States">
+            <option>Andhra Pradesh</option>
+            <option>Arunachal Pradesh</option>
+            <option>Assam</option>
+            <option>Bihar</option>
+            <option>Chhattisgarh</option>
+            <option>Goa</option>
+            <option>Gujarat</option>
+            <option>Haryana</option>
+            <option>Himachal Pradesh</option>
+            <option>Jharkhand</option>
+            <option>Karnataka</option>
+            <option>Kerala</option>
+            <option>Madhya Pradesh</option>
+            <option>Maharashtra</option>
+            <option>Manipur</option>
+            <option>Meghalaya</option>
+            <option>Mizoram</option>
+            <option>Nagaland</option>
+            <option>Odisha</option>
+            <option>Punjab</option>
+            <option>Rajasthan</option>
+            <option>Sikkim</option>
+            <option>Tamil Nadu</option>
+            <option>Telangana</option>
+            <option>Tripura</option>
+            <option>Uttar Pradesh</option>
+            <option>Uttarakhand</option>
+            <option>West Bengal</option>
+          </optgroup>
+          <optgroup label="Union Territories">
+            <option>Andaman &amp; Nicobar Islands</option>
+            <option>Chandigarh</option>
+            <option>Dadra &amp; Nagar Haveli</option>
+            <option>Delhi</option>
+            <option>Jammu &amp; Kashmir</option>
+            <option>Ladakh</option>
+            <option>Lakshadweep</option>
+            <option>Puducherry</option>
+          </optgroup>
+        </select>
+
+        <div class="flbl fgap">🎯 Market Target</div>
+        <select id="mktgt" aria-label="Market target">
+          <option value="local">Local Mandi (District Market)</option>
+          <option value="state">State Market / APMC</option>
+          <option value="national">National Market (e-NAM)</option>
+          <option value="export">Export Market</option>
+        </select>
+
+        <div class="flbl fgap">🚜 Farm Size</div>
+        <select id="farm" aria-label="Farm size">
+          <option value="small">Small (&lt;2 acres)</option>
+          <option value="medium" selected>Medium (2–10 acres)</option>
+          <option value="large">Large (10–50 acres)</option>
+          <option value="xlarge">Very Large (&gt;50 acres)</option>
+        </select>
+      </div>
+    </div>
+
+    <button class="bta" onclick="analyse()">
+      <div class="spin" id="spin"></div>
+      <span id="btxt">🤖 Run ML Analysis – రైతే రాజు</span>
+    </button>
+
+    <!-- Result card -->
+    <div class="rc" id="rc">
+      <div class="vrow">
+        <div class="vico" id="vico">🌟</div>
+        <div>
+          <div class="vtit" id="vtit">Excellent!</div>
+          <div class="vtel" id="vtel"></div>
+        </div>
+      </div>
+
+      <div class="rtabs">
+        <div class="rtab active" onclick="stab('ov',this)">📊 Overview</div>
+        <div class="rtab" onclick="stab('mk',this)">💹 Market</div>
+        <div class="rtab" onclick="stab('cl',this)">🌧️ Climate</div>
+        <div class="rtab" onclick="stab('tp',this)">💡 Tips</div>
+      </div>
+
+      <div id="pov" class="rpane active"></div>
+      <div id="pmk" class="rpane"></div>
+      <div id="pcl" class="rpane"></div>
+      <div id="ptp" class="rpane"></div>
+    </div>
+  </section>
+
+  <!-- State Reference Divider -->
+  <div class="div" id="reference">
+    <span class="divl">📋 All India Agricultural Reference Guide</span>
+  </div>
+
+  <!-- Search + Filter -->
+  <div class="sw">
+    <span class="sico">🔍</span>
+    <input type="text" id="srch" placeholder="Search state, soil, crop or climate…" oninput="filterCards()" aria-label="Search states">
+  </div>
+
+  <div class="ftabs">
+    <div class="ft active" onclick="setF('all',this)">All <span class="cnt">36</span></div>
+    <div class="ft" onclick="setF('state',this)">States <span class="cnt">28</span></div>
+    <div class="ft" onclick="setF('ut',this)">Union Territories <span class="cnt">8</span></div>
+    <div class="ft" onclick="setF('north',this)">North India</div>
+    <div class="ft" onclick="setF('south',this)">South India</div>
+    <div class="ft" onclick="setF('east',this)">East India</div>
+    <div class="ft" onclick="setF('west',this)">West India</div>
+    <div class="ft" onclick="setF('highrain',this)">🌧️ High Rainfall</div>
+    <div class="ft" onclick="setF('arid',this)">🏜️ Arid Zone</div>
+  </div>
+
+  <div class="shint">↓ Scroll to explore all 36 states and union territories</div>
+
+  <div class="sgrid" id="sgrid"></div>
+
+</main>
+
+<!-- ══ CONTACT ══════════════════════════════════════════════════════════════ -->
+<section class="contact">
+  <div style="background:linear-gradient(135deg,rgba(30,92,40,.85),rgba(13,38,20,.95));border-radius:24px;padding:38px 46px;border:1.5px solid rgba(212,135,10,.25);box-shadow:0 8px 40px rgba(0,0,0,.3);display:flex;align-items:flex-start;gap:40px;flex-wrap:wrap">
+    <div style="flex:1;min-width:220px">
+      <div style="font-size:1.05rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--al);margin-bottom:10px">🌿 Contact Us</div>
+      <div style="font-family:'Playfair Display',serif;font-size:1.45rem;font-weight:700;color:#fff;margin-bottom:8px">Got a question? We're here for every farmer.</div>
+      <div style="font-size:.88rem;color:rgba(254,249,237,.55);line-height:1.7">Reach out for crop advice, pricing queries,<br>ML model feedback or partnership ideas.</div>
+    </div>
+    <div style="min-width:240px">
+      <a href="mailto:nagamahendram098@gmail.com"
+         style="display:flex;align-items:center;gap:13px;background:rgba(255,255,255,.07);border-radius:14px;padding:14px 18px;text-decoration:none;border:1px solid rgba(255,255,255,.12);transition:all .2s"
+         onmouseover="this.style.background='rgba(212,135,10,.2)'"
+         onmouseout="this.style.background='rgba(255,255,255,.07)'">
+        <span style="font-size:1.5rem">📧</span>
+        <div>
+          <div style="font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:rgba(254,249,237,.4)">Email Us</div>
+          <div style="font-size:.92rem;font-weight:600;color:var(--al)">nagamahendram098@gmail.com</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══════════════════════════════════════════════════════════════ -->
+<footer>
+  <div class="fphrase">
+    <div style="font-family:'Playfair Display',serif;font-size:1.22rem;font-weight:700;color:var(--gold);letter-spacing:.4px;margin-bottom:4px">
+      "The farmer who feeds the world deserves to rule it — రైతే రాజు."
+    </div>
+    <div style="font-size:.8rem;color:rgba(240,180,41,.5);letter-spacing:1.4px;text-transform:uppercase">
+      Every seed you sow is an act of courage. Every harvest is your crown.
+    </div>
+  </div>
+  <div class="fcredits">
+    <div style="color:rgba(254,249,237,.5);font-size:.8rem;line-height:2">
+      🌾 Built with deep respect for the hands that feed India &nbsp;|&nbsp;
+      <span style="color:rgba(240,180,41,.5)">రైతే రాజు</span> — For Farmers, By Farmers &nbsp;|&nbsp;
+      ML: scikit-learn Random Forest · Data: ICAR · Prices: eNAM / AGMARKNET (indicative) · Rainfall: IMD
+    </div>
+    <div style="margin-top:5px;font-size:.76rem;color:rgba(254,249,237,.28)">
+      🙏 With deep respect and gratitude to every farmer of India —
+      <em>You are the true kings of this land.</em>
+    </div>
+  </div>
+</footer>
+
+<!-- ══ SCRIPTS ══════════════════════════════════════════════════════════════ -->
+<!-- Load order matters: model weights → state data → app logic → card renderer -->
+<script src="assets/model.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/cards.js"></script>
+
+</body>
+</html>
