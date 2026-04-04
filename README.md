@@ -54,25 +54,7 @@ raithe-raju/
 └── README.md
 ```
 
----
-
-## How to deploy
-
-### GitHub Pages
-1. Push this folder to a GitHub repo
-2. Go to **Settings → Pages → Source → main branch / root**
-3. Your site goes live at `https://username.github.io/repo-name`
-
-### Render (Static Site)
-1. Connect your GitHub repo at [render.com](https://render.com)
-2. Set **Publish Directory** to `.`  (a single dot)
-3. Leave Build Command blank
-4. Deploy
-
-### Netlify
-1. Go to [app.netlify.com/drop](https://app.netlify.com/drop)
-2. Drag the entire project folder and drop it
-3. Instant live URL
+--
 
 ---
 
